@@ -1,0 +1,11 @@
+name: ZyroxAnnounce
+version: '1.0.0'
+main: com.zyrox.announce.ZyroxAnnounce
+api-version: '1.21.11'
+commands:
+  an:
+    description: Announcements
+    permission: zyroxannounce.admin
+permissions:
+  zyroxannounce.admin:
+    default: op
